@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://jeff-scruggs-web.github.io/sitemap.xml
